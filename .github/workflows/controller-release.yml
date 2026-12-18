@@ -1,31 +1,6 @@
 name: Oracle Controller Release
 
 on:
-  pull_request:
-    paths:
-      - "AppResources/**"
-      - "Sources/**"
-      - "scripts/build-controller-app.sh"
-      - "scripts/create-controller-dmg.sh"
-      - "scripts/notarize-controller-release.sh"
-      - ".github/workflows/controller-release.yml"
-      - "Package.swift"
-      - "Package.resolved"
-  push:
-    branches:
-      - main
-      - oracle-operator-upgrade
-    tags:
-      - "v*"
-    paths:
-      - "AppResources/**"
-      - "Sources/**"
-      - "scripts/build-controller-app.sh"
-      - "scripts/create-controller-dmg.sh"
-      - "scripts/notarize-controller-release.sh"
-      - ".github/workflows/controller-release.yml"
-      - "Package.swift"
-      - "Package.resolved"
   workflow_dispatch:
 
 jobs:
